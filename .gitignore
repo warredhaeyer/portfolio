@@ -45,3 +45,15 @@ Thumbs.db
 /src/components/PedestriansScene.tsx
 /src/scenes/
 /src/vendor/dragons.ts
+
+# Local agent instructions and private planning
+AGENTS.md
+CLAUDE.md
+plan.md
+.agents/
+.claude/
+.opencode/
+docs/superpowers/
+
+# Local deployment metadata
+.vercel/
