@@ -39,7 +39,7 @@ export function ContactForm() {
         <label>Email address<input name="email" type="email" autoComplete="email" placeholder="alex@example.com" required maxLength={200} /></label>
       </div>
       <label>What’s on your mind?<textarea name="message" rows={4} placeholder="An opportunity, a question, or just a hello…" required maxLength={3000} /></label>
-      <div className="form-bottom"><span className="micro muted">{profile.email ? 'Opens your email app. No data stored.' : 'Preview mode · delivery not connected'}</span><button className="button primary" type="submit">Prepare message <ArrowUpRight size={15} /></button></div>
+      <div className="form-bottom">{!profile.email && <span className="micro muted">Preview mode · delivery not connected</span>}<button className="button primary" type="submit">Prepare message <ArrowUpRight size={15} /></button></div>
       {feedback && <div className="form-feedback" role="status"><p>{feedback}</p>{message && <><label className="mt-3">Your email draft<textarea aria-label="Your email draft" readOnly value={message} rows={7} /></label><button className="button secondary mt-3" type="button" onClick={copy}>{copied ? <Check size={14} /> : <Copy size={14} />}{copied ? 'Copied' : 'Copy draft'}</button></>}</div>}
     </form>
   )
