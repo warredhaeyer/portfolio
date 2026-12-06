@@ -45,6 +45,15 @@ test('theme switches and persists on reload', async ({ page }) => {
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark')
 })
 
+test('public contact address displays and copies the custom-domain email', async ({ page, context }) => {
+  await context.grantPermissions(['clipboard-read', 'clipboard-write'])
+  await page.goto('/#contact')
+  const email = page.getByRole('button', { name: 'contact@warre.eu', exact: true })
+  await expect(email).toBeVisible()
+  await email.click()
+  expect(await page.evaluate(() => navigator.clipboard.readText())).toBe('contact@warre.eu')
+})
+
 test('contact validates fields and prepares an honest draft without network delivery', async ({ page, context }) => {
   await context.grantPermissions(['clipboard-read', 'clipboard-write'])
   await page.goto('/#contact')

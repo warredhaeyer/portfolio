@@ -8,7 +8,7 @@ export const profile = {
 		"Second-year Applied Technologies student at HOGENT. This is where I share my projects and what I’m learning.",
 	about:
 		"I’m a second-year Applied Technologies student at HOGENT. I’m using this portfolio to share my work as I build experience. More projects and details about my background will follow.",
-	email: "warredhaeyer@protonmail.com" as string | null,
+	email: "contact@warre.eu" as string | null,
 	github: "https://www.github.com/warredhaeyer" as string | null,
 	linkedin: "https://www.linkedin.com/in/warredhaeyer/" as string | null,
 	education: {
