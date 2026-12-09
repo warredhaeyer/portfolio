@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { ArrowDown, ArrowUp, ArrowUpRight, Check, GitFork, GraduationCap, BriefcaseBusiness, Mail, Moon, Sun } from 'lucide-react'
+import { Analytics } from '@vercel/analytics/react'
 import { StormDragonsScene } from './components/StormDragonsScene'
 import { ProjectCard } from './components/ProjectCard'
 import { ContactForm } from './components/ContactForm'
@@ -44,6 +45,7 @@ export default function App() {
 
   return (
     <>
+      <Analytics />
       <a className="skip-link" href="#main">Skip to content</a>
       <div className="ambient-grid" aria-hidden="true" />
       <div className="page-frame">
